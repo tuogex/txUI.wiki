@@ -13,5 +13,5 @@ A component that draws text with a background.
 * `textAlign` default: "center" - alignment of the label text
 
 #Functions
-`function draw(self)` - draws the label - should only be called by the library itself
-`function update(self)` - called every update cycle
+* `function draw(self)` - draws the label - should only be called by the library itself
+* `function update(self)` - called every update cycle
