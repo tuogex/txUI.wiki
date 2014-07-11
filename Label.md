@@ -1,0 +1,17 @@
+A component that draws text with a background.
+#Fields
+* `x` default: 1 - x value of the component
+* `y` default: 1 - y value of the component
+* `h` default: 1 - height of the component
+* `w` default: 16 - width of the component
+* `z` default: 0 - z value of the component
+* `parent` - parent window object of the component
+* `removed` - whether the component has been queued for removal - should only be modified by the library itself
+* `bgColor` default: colors.white - the background color
+* `textColor` default: colors.black - the color of the text
+* `text` default: "txUI Label" - text displayed by the label
+* `textAlign` default: "center" - alignment of the label text
+
+#Functions
+`function draw(self)` - draws the label - should only be called by the library itself
+`function update(self)` - called every update cycle
