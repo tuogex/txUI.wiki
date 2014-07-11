@@ -1,5 +1,5 @@
 Welcome to the txUI wiki!
 ## Component Documentation
-* Button
+* [Button](Button)
 * Label
 * TextField
