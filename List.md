@@ -16,6 +16,7 @@ A list stores buttons and labels and allows you to scroll through them. A list s
 * `textAlign` default: "center" - alignment of the text
 * `scrollBarColor` default: colors.gray - color of the scroll bar
 * `scrollBarTextColor` default: colors.white - color of the arrows on the scroll bar
+* `scrollBar` default: true - whether the scroll bar is displayed
 * `displayOffset` default: 0 - offset for displaying the elements in the list - should only be modified by the library itself
 * `components` - table of all components - should only be modified by the library itself
 
