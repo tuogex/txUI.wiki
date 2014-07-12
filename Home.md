@@ -1,4 +1,9 @@
 Welcome to the txUI wiki!
+## Core Classes Documentation
+* UIManager
+* DrawUtils
+* Window
+
 ## Component Documentation
 * [Button](Button)
 * [Label](Label)
