@@ -20,3 +20,5 @@ A button is a clickable component that can have an action associated with it.
 * `function draw(self)` - draws the button - should only be called by the library itself
 * `function click(self)` - called by the library on a click event to check if the button has been clicked
 * `function update(self)` - called every update cycle
+* `function termX(self)` - returns the x position on the terminal
+* `function termY(self)` - returns the y position on the terminal
