@@ -13,6 +13,7 @@ A component that allows for text input.
 * `placeholder` default: "txUI TextField" - text displayed in when the field is empty
 * `text` default: "" - text displayed by the label
 * `textAlign` default: "center" - alignment of the label text
+* `textMask` default: "" - text mask for password input
 * `active` default: false - whether this is the active component - should only be modified by the library
 * `cursorPos` default: 0 - position of the cursor in the textfield
 * `displayOffset` default: 0 - offset of the text in the textfield - should only be modified by the library
