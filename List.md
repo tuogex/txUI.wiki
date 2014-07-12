@@ -23,6 +23,7 @@ A list stores buttons and labels and allows you to scroll through them. A list s
 #Functions
 * `function draw(self)` - draws the label - should only be called by the library itself
 * `function click(self, x, y)` - called by the library on a click event to pass the event along to the elements of the list
+* `function scroll(self, direction)` - called by the library on a scroll event to scroll through the list if the list is the active component
 * `function addComponent(self, componentTbl)` - adds a component to the list - must be a [label](Label) or [button](Button)
 * `function update(self)` - called every update cycle
 * `function termX(self)` - returns the x position on the terminal
