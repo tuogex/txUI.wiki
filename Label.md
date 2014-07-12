@@ -15,3 +15,5 @@ A component that draws text with a background.
 #Functions
 * `function draw(self)` - draws the label - should only be called by the library itself
 * `function update(self)` - called every update cycle
+* `function termX(self)` - returns the x position on the terminal
+* `function termY(self)` - returns the y position on the terminal
