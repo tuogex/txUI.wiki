@@ -24,3 +24,5 @@ A component that allows for text input.
 * `function key(self, keyCode)` - called by the library on a key event
 * `function char(self, char)` - called by the library on a char event
 * `function update(self)` - called every update cycle and should not be modified
+* `function termX(self)` - returns the x position on the terminal
+* `function termY(self)` - returns the y position on the terminal
