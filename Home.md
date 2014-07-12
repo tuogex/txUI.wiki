@@ -9,3 +9,4 @@ Welcome to the txUI wiki!
 * [Label](Label)
 * [TextField](TextField)
 * [List](List)
+* [Checkbox](Checkbox)
