@@ -23,4 +23,4 @@ A component that allows for text input.
 * `function action(self)` - called by the library on a click event by `function click(self, x, y)`
 * `function key(self, keyCode)` - called by the library on a key event
 * `function char(self, char)` - called by the library on a char event
-* `function update(self)` - called every update cycle
+* `function update(self)` - called every update cycle and should not be modified
