@@ -6,6 +6,7 @@ Manages all the windows and handles events.
 * `function drawAll(self)` - draws all visible windows added to the manager
 * `function appUpdate(self)` - called every update cycle after events have been handled
 * `function startUpdateCycle(self)` - starts the update cycle
+* `function setVisibleWindow(self, windowTbl)` - sets the window to be the only visible window
 * `function addWindow(self, windowTbl)` - add a window to the manager
 * `function closeWindow(self, windowTbl)` - queue a window to be closed
 * `function terminate(self)` - called on a terminate event
