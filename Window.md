@@ -1,4 +1,6 @@
 Acts as a surface to draw and hold components on.
+
+Class documentation updated for v0.4.0-alpha.
 #Fields
 * `bgColor` default: colors.lightGray - background color of the window
 * `tlColor` default: colors.gray - color of the title label of the window
@@ -9,7 +11,7 @@ Acts as a surface to draw and hold components on.
 * `y` default: 1 - y value of the window
 * `h` default: 1 - height of the window
 * `w` default: 1 - width of the window
-* `visible` default: true - whether the window is visible
+* `visible` default: false - whether the window is visible
 * `closed` default: false - whether the window has been queued for removal
 
 #Functions
@@ -24,4 +26,5 @@ Acts as a surface to draw and hold components on.
 * `function char(self, char)` - called by the library on a char event
 * `function scroll(self, direction)` - called by the library on as scroll event
 * `function drag(self, x, y)` - called by the library on a drag event
+* `function onView(self)` - called by `UIManager:setVisibleWindow` when a previously invisible window has been set to visible
 * `function update(self)` - called by the library on an update cycle
