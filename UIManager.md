@@ -1,6 +1,6 @@
 Manages all the windows and handles events.
 
-Class documentation updated for v0.4.0-alpha.
+Class documentation updated for v0.5.0-alpha.
 #Fields
 * `windows` default: {} - all the windows that have been added to the manager
 
