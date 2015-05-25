@@ -13,3 +13,4 @@ Class documentation updated for v0.4.0-alpha.
 * `function closeWindow(self, windowTbl)` - queue a window to be closed
 * `function terminate(self)` - called on a terminate event
 * `function exit(self)` - clears the terminal and exits the program
+* `function cloneComponent(self, obj, [copied])` - clones the component `obj` by deep copy, the `copied` argument is used internally and should not be set by the user
