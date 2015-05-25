@@ -27,3 +27,5 @@ A component that allows for text input.
 * `function update(self)` - called every update cycle and should not be modified
 * `function termX(self)` - returns the x position on the terminal
 * `function termY(self)` - returns the y position on the terminal
+* `function setPos(self, x, y)` - sets the position of the component
+* `function setSize(self, w, h)` - sets the size of the component
