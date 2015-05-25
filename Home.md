@@ -1,6 +1,7 @@
 Welcome to the txUI wiki!
 ## Core Classes Documentation
 * [UIManager](UIManager)
+ * [Inheritance](Inheritance)
 * [DrawUtils](DrawUtils)
 * [Window](Window)
 
