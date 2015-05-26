@@ -12,6 +12,7 @@ A component that draws text with a background.
 * `textColor` default: colors.black - the color of the text
 * `text` default: "txUI Label" - text displayed by the label
 * `textAlign` default: "center" - alignment of the label text
+* `vertCenter` default: true - whether to vertically center the text
 
 #Functions
 * `function draw(self)` - draws the label - should only be called by the library itself
