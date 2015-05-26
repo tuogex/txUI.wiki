@@ -15,6 +15,7 @@ A button is a clickable component that can have an action associated with it.
 * `active` default: false - whether the button is active - should only be modified by the library itself
 * `text` default: "txUI Button" - text displayed by the button
 * `textAlign` default: "center" - alignment of the text inside the button
+* `vertCenter` default: true - whether to vertically center the text
 
 # Functions
 * `function action(self)` - called by `function click(self, x, y)` when the button is clicked
