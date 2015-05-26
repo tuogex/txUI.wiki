@@ -7,6 +7,7 @@ A Checkbox component lets users make a boolean choice.
 * `z` default: 0 - z value of the component
 * `parent` - parent window object of the component
 * `removed` - whether the component has been queued for removal - should only be modified by the library itself
+* `visible` default: true - whether the component is visible
 * `bgColor` default: colors.lightGray - color of the background of the text
 * `boxColor` default: colors.white - color of the background of the checkbox
 * `textColor` default: colors.black - color of the text
