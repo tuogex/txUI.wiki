@@ -11,3 +11,4 @@ Welcome to the txUI wiki!
 * [TextField](TextField)
 * [List](List)
 * [Checkbox](Checkbox)
+* [ProgressBar](ProgressBar)
