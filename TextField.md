@@ -7,6 +7,7 @@ A component that allows for text input.
 * `z` default: 0 - z value of the component
 * `parent` - parent window object of the component
 * `removed` - whether the component has been queued for removal - should only be modified by the library itself
+* `visible` default: true - whether the component is visible
 * `bgColor` default: colors.white - the background color
 * `textColor` default: colors.black - the color of the text
 * `placeholderColor` default: colors.lightGray - the color of the placeholder text
