@@ -1,8 +1,8 @@
 Welcome to the txUI wiki!
 ## Core Classes Documentation
-* [UIManager](UIManager)
+* [Controller](Controller)
  * [Inheritance](Inheritance)
-* [DrawUtils](DrawUtils)
+* [Utils](Utils)
 * [Window](Window)
 
 ## Component Documentation
