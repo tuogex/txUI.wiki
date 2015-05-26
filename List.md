@@ -7,6 +7,7 @@ A list stores buttons and labels and allows you to scroll through them. A list s
 * `z` default: 0 - z value of the component
 * `parent` - parent window object of the component
 * `removed` - whether the component has been queued for removal - should only be modified by the library itself
+* `visible` default: true - whether the component is visible
 * `bgColor` default: colors.white - the background color
 * `bgColorStripe` default: colors.lightGray - the background color of the striped elements
 * `textColor` default: colors.black - the color of the text
