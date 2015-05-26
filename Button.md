@@ -7,6 +7,7 @@ A button is a clickable component that can have an action associated with it.
 * `z` default: 0 - z value of the component
 * `parent` - parent window object of the component
 * `removed` - whether the component has been queued for removal - should only be modified by the library itself
+* `visible` default: true - whether the component is visible
 * `color` default: colors.lightBlue - the background color
 * `textColor` default: colors.white - the color of the text
 * `activeColor` default: colors.blue - the color of the background color when the button is active
