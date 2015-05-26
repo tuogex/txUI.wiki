@@ -13,6 +13,10 @@ Class documentation updated for v0.4.0-alpha.
 * `w` default: 1 - width of the window
 * `visible` default: false - whether the window is visible
 * `closed` default: false - whether the window has been queued for removal
+* `draggable` default: false - whether the window is draggable
+* `hasShadow` default: false - whether the window has a shadow
+* `shadowColor` default: colors.black - color for the window shadow
+* `lastClick` default: {} - used internally for window movement from drag; should not be set by the user
 
 #Functions
 * `function draw(self)` - draws the window
